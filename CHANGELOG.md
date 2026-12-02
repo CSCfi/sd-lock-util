@@ -7,6 +7,10 @@ and this project adheres to [Calendar Versioning](https://calver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- Configure Renovate to require dependency dashboard approval for all updates
+
 ## [2026.12.0] - 2026-12-02
 
 ### Fixed
