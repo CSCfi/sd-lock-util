@@ -76,7 +76,7 @@ async def unlock(
     await sd_lock_utility.client.whitelist_key(session, privkey.public_key.encode())  # type: ignore
 
     # Pre-fetch the token to make the object storage API endpoint defined
-    if not opts["no_content_download"]:
+    if not opts["no_content_download"] and not opts["use_s3"]:
         sd_lock_utility.common.conditional_echo_debug(
             opts, "Authenticating with Openstack."
         )
