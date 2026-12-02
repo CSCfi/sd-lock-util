@@ -7,6 +7,13 @@ and this project adheres to [Calendar Versioning](https://calver.org/).
 
 ## [Unreleased]
 
+## [2026.12.0] - 2026-12-02
+
+### Fixed
+
+- (users) `sd-unlock` no longer checks for CSC username and password when it's not necessary
+- `sd-unlock` no longer checks for CSC/Openstack username and password when it's not necessary
+
 ## [2026.11.0] - 2026-11-12
 
 ### Changed
@@ -251,7 +258,8 @@ and this project adheres to [Calendar Versioning](https://calver.org/).
 - sd-migrate-headers command can be used to migrate headers between bucket copies
 
 
-[Unreleased]: https://gitlab.ci.csc.fi/sds-dev/sd-connect/sd-lock-util/compare/2026.11.0...HEAD
+[Unreleased]: https://gitlab.ci.csc.fi/sds-dev/sd-connect/sd-lock-util/compare/2026.12.0...HEAD
+[2026.12.0]: https://gitlab.ci.csc.fi/sds-dev/sd-connect/sd-lock-util/compare/2026.11.0...2026.12.0
 [2026.11.0]: https://gitlab.ci.csc.fi/sds-dev/sd-connect/sd-lock-util/compare/2026.10.6...2026.11.0
 [2026.10.6]: https://gitlab.ci.csc.fi/sds-dev/sd-connect/sd-lock-util/compare/2026.10.5...2026.10.6
 [2026.10.5]: https://gitlab.ci.csc.fi/sds-dev/sd-connect/sd-lock-util/compare/2026.10.4...2026.10.5
