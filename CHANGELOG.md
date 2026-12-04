@@ -11,6 +11,10 @@ and this project adheres to [Calendar Versioning](https://calver.org/).
 
 - Configure Renovate to require dependency dashboard approval for all updates
 
+### Added
+
+- (users) reminder that github is not actively monitored
+
 ## [2026.12.0] - 2026-12-02
 
 ### Fixed
