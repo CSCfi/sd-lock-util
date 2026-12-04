@@ -2,6 +2,9 @@
 
 If you're reading this, it means you saw something that is not right, you want to add a new feature or your manager asked you to contribute to this. In any case we are glad and it would be awesome if you can contribute.
 
+<!--- Following message only concerns users on GitHub side --->
+**PLEASE NOTE: This is not an official channel for contacting CSC and we don't actively follow pull requests and issues here. Please send a message to servicedesk@csc.fi.**
+
 ### Testing
 
 We have a handful of unit tests. In our Git workflow unit tests are run on every Push and Pull Request.

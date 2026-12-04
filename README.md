@@ -12,6 +12,9 @@ bundled together with the main Web UI of SD Connect.
 For smaller datasets the Web UI is recommended, but the CLI tool should
 work with most datasets that one can encounter.
 
+<!--- Following message only concerns users on GitHub side --->
+**PLEASE NOTE: This is not an official channel for contacting CSC and we don't actively follow pull requests and issues here. Please send a message to servicedesk@csc.fi.**
+
 ### Requirements
 
 Python 3.12+ is required.
